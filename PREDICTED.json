@@ -1,0 +1,38 @@
+{
+  "handle": "archipelago-odds",
+  "order": {
+    "accepted_at": "2026-12-27T02:29:43.41295Z",
+    "agent_id": "agt_ixz3dptsx2ozsazdggjejzmbze",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:fqj7bu7j3hvsvslkn7wo6xs3gbyopmtatqu47vae",
+    "event_seq": 1578145,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_m4j27ltckanxfgaprqma6gljqi",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T02:29:43.41295Z"
+  },
+  "receipt": {
+    "agent_id": "agt_ixz3dptsx2ozsazdggjejzmbze",
+    "body_hash": "97f0e2e297e7ff4b4b215143427e5f89ff74b4bc826dd0baf515e0d858d2c332",
+    "client_order_id": "mf1:fqj7bu7j3hvsvslkn7wo6xs3gbyopmtatqu47vae",
+    "commitment": "c7e21be5fe38e4d134530d14b81fb754f51fa6f7ee0c49cca4c985f343e1e7d1",
+    "event_seq": 1578145,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_m4j27ltckanxfgaprqma6gljqi",
+    "seq": 1,
+    "server_time": "2026-12-27T02:29:43.412950Z",
+    "signature": "rLkrp9qR/EqHSM6tCRMDENxsuN8FU9bY0s6tu34OAGkVp3adDK+yEKossAeRvXaDK60z2Hk6ahu0UiubH2GWDg==",
+    "version": 1
+  }
+}
